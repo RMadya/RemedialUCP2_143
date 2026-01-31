@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Sistem Manajemen Buku</string>
+    
+    <!-- Menu -->
+    <string name="menu_buku">Buku</string>
+    <string name="menu_kategori">Kategori</string>
+    <string name="menu_pengarang">Pengarang</string>
+    <string name="menu_eksemplar">Eksemplar</string>
+    <string name="menu_audit_log">Audit Log</string>
+    
+    <!-- Actions -->
+    <string name="action_tambah">Tambah</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_hapus">Hapus</string>
+    <string name="action_simpan">Simpan</string>
+    <string name="action_batal">Batal</string>
+    <string name="action_cari">Cari</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_refresh">Refresh</string>
+    
+    <!-- Buku -->
+    <string name="judul_buku">Judul Buku</string>
+    <string name="isbn">ISBN</string>
+    <string name="tahun_terbit">Tahun Terbit</string>
+    <string name="penerbit">Penerbit</string>
+    <string name="jumlah_halaman">Jumlah Halaman</string>
+    <string name="bahasa">Bahasa</string>
+    <string name="sinopsis">Sinopsis</string>
+    <string name="kategori">Kategori</string>
+    <string name="pengarang">Pengarang</string>
+    <string name="total_eksemplar">Total Eksemplar</string>
+    <string name="eksemplar_tersedia">Eksemplar Tersedia</string>
+    
+    <!-- Kategori -->
+    <string name="nama_kategori">Nama Kategori</string>
+    <string name="deskripsi_kategori">Deskripsi Kategori</string>
+    <string name="parent_kategori">Parent Kategori</string>
+    <string name="sub_kategori">Sub Kategori</string>
+    <string name="tanpa_kategori">Tanpa Kategori</string>
+    <string name="kategori_root">Kategori Root</string>
+    
+    <!-- Pengarang -->
+    <string name="nama_pengarang">Nama Pengarang</string>
+    <string name="biografi">Biografi</string>
+    <string name="negara_asal">Negara Asal</string>
+    
+    <!-- Eksemplar -->
+    <string name="kode_eksemplar">Kode Eksemplar</string>
+    <string name="status_eksemplar">Status Eksemplar</string>
+    <string name="kondisi_fisik">Kondisi Fisik</string>
+    <string name="lokasi_rak">Lokasi Rak</string>
+    <string name="tanggal_akuisisi">Tanggal Akuisisi</string>
+    <string name="harga_akuisisi">Harga Akuisisi</string>
+    
+    <!-- Status Eksemplar -->
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_dipinjam">Dipinjam</string>
+    <string name="status_dalam_perbaikan">Dalam Perbaikan</string>
+    <string name="status_hilang">Hilang</string>
+    <string name="status_rusak">Rusak</string>
+    
+    <!-- Kondisi Fisik -->
+    <string name="kondisi_sangat_baik">Sangat Baik</string>
+    <string name="kondisi_baik">Baik</string>
+    <string name="kondisi_cukup">Cukup</string>
+    <string name="kondisi_buruk">Buruk</string>
+    
+    <!-- Dialog -->
+    <string name="dialog_hapus_title">Konfirmasi Hapus</string>
+    <string name="dialog_hapus_message">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="dialog_hapus_kategori_title">Opsi Penghapusan Kategori</string>
+    <string name="dialog_hapus_kategori_message">Kategori ini memiliki buku. Pilih opsi:</string>
+    <string name="dialog_hapus_kategori_opsi_hapus_buku">Hapus semua buku dalam kategori</string>
+    <string name="dialog_hapus_kategori_opsi_pindah">Pindahkan buku ke "Tanpa Kategori"</string>
+    
+    <!-- Messages -->
+    <string name="msg_berhasil_simpan">Data berhasil disimpan</string>
+    <string name="msg_berhasil_hapus">Data berhasil dihapus</string>
+    <string name="msg_berhasil_update">Data berhasil diupdate</string>
+    <string name="msg_gagal_simpan">Gagal menyimpan data</string>
+    <string name="msg_gagal_hapus">Gagal menghapus data</string>
+    <string name="msg_gagal_update">Gagal mengupdate data</string>
+    <string name="msg_data_kosong">Tidak ada data</string>
+    <string name="msg_loading">Memuat data…</string>
+    
+    <!-- Error Messages -->
+    <string name="error_field_required">Field ini wajib diisi</string>
+    <string name="error_invalid_input">Input tidak valid</string>
+    <string name="error_cyclic_reference">Terdeteksi cyclic reference pada kategori</string>
+    <string name="error_buku_dipinjam">Tidak dapat menghapus. Ada buku yang sedang dipinjam</string>
+    <string name="error_minimal_pengarang">Buku harus memiliki minimal 1 pengarang</string>
+    
+    <!-- Hints -->
+    <string name="hint_cari_buku">Cari judul, ISBN, atau penerbit…</string>
+    <string name="hint_cari_kategori">Cari nama kategori…</string>
+    <string name="hint_cari_pengarang">Cari nama pengarang…</string>
+    <string name="hint_pilih_kategori">Pilih kategori</string>
+    <string name="hint_pilih_pengarang">Pilih pengarang</string>
+    
+    <!-- Empty State -->
+    <string name="empty_buku">Belum ada buku. Tambahkan buku baru dengan tombol + di bawah</string>
+    <string name="empty_kategori">Belum ada kategori. Tambahkan kategori baru dengan tombol + di bawah</string>
+    <string name="empty_pengarang">Belum ada pengarang. Tambahkan pengarang baru dengan tombol + di bawah</string>
+    
+    <!-- Info -->
+    <string name="info_jumlah_buku">%d Buku</string>
+    <string name="info_jumlah_sub_kategori">%d Sub Kategori</string>
+    <string name="info_level_hierarki">Level %d</string>
+</resources>
